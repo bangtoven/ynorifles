@@ -10,5 +10,11 @@
     "not_found_handling": "none"
   },
   "workers_dev": true,
-  "preview_urls": false
+  "preview_urls": false,
+  "routes": [
+    {
+      "pattern": "ynorifles.xyz/*",
+      "zone_name": "ynorifles.xyz"
+    }
+  ]
 }
