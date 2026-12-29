@@ -13,8 +13,8 @@
   "preview_urls": false,
   "routes": [
     {
-      "pattern": "ynorifles.xyz/*",
-      "zone_name": "ynorifles.xyz"
+      "pattern": "ynorifles.xyz",
+      "custom_domain": true
     }
   ]
 }
