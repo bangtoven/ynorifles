@@ -1,0 +1,12 @@
+{
+  "name": "ynorifles-web",
+  "compatibility_date": "2026-07-24",
+  "build": {
+    "command": "node build.mjs"
+  },
+  "assets": {
+    "directory": "./web-dist",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "none"
+  }
+}
